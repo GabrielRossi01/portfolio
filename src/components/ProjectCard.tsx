@@ -99,7 +99,6 @@ function ScreenImage({
 
 function PreviewVideo({ video }: { video: ProjectVideo }) {
   const videoRef = useRef<HTMLVideoElement>(null);
-  const barRef = useRef<HTMLDivElement>(null);
   const reduceMotion = useReducedMotion();
   // O atributo poster (e o preload do vídeo) baixa a imagem assim que o HTML é
   // lido, mesmo com o card muito abaixo da dobra. Só entram quando o card
@@ -142,37 +141,20 @@ function PreviewVideo({ video }: { video: ProjectVideo }) {
     };
   }, [reduceMotion]);
 
-  const updateProgress = () => {
-    const video = videoRef.current;
-    const bar = barRef.current;
-    if (!video || !bar || !video.duration) return;
-    bar.style.transform = `scaleX(${video.currentTime / video.duration})`;
-  };
-
   return (
-    <>
-      <video
-        ref={videoRef}
-        muted
-        loop
-        playsInline
-        preload={near ? "metadata" : "none"}
-        poster={near ? video.poster : undefined}
-        aria-hidden="true"
-        onTimeUpdate={updateProgress}
-        className="absolute inset-0 h-full w-full object-cover"
-      >
-        {video.webm && <source src={video.webm} type="video/webm" />}
-        <source src={video.mp4} type="video/mp4" />
-      </video>
-      <div className="absolute inset-x-0 bottom-0 h-0.5 bg-white/10">
-        <div
-          ref={barRef}
-          className="h-full origin-left bg-orange-500 transition-transform duration-200 ease-linear"
-          style={{ transform: "scaleX(0)" }}
-        />
-      </div>
-    </>
+    <video
+      ref={videoRef}
+      muted
+      loop
+      playsInline
+      preload={near ? "metadata" : "none"}
+      poster={near ? video.poster : undefined}
+      aria-hidden="true"
+      className="absolute inset-0 h-full w-full object-cover"
+    >
+      {video.webm && <source src={video.webm} type="video/webm" />}
+      <source src={video.mp4} type="video/mp4" />
+    </video>
   );
 }
 

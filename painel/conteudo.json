@@ -23,15 +23,19 @@
       "nome": "Knowball",
       "descricao": "Grassroots football: tournaments, matches and reports, with a secure REST API and an AI assistant.",
       "linkTexto": "knowball-oracle/knowball-api",
-      "url": "https://github.com/knowball-oracle/knowball-api.git",
       "miniatura": "painel/knowball.webp"
     },
     {
       "nome": "Bootlift",
       "descricao": "Open-source GitHub Action that checks Spring Boot 4 readiness on every pull request.",
       "linkTexto": "GabrielRossi01/bootlift",
-      "url": "https://github.com/GabrielRossi01/bootlift",
       "miniatura": "painel/bootlift.webp"
+    },
+    {
+      "nome": "Lanima",
+      "descricao": "Offline-first PWA study planner for Biomedicine, with AI summaries and quizzes cited from your own files.",
+      "linkTexto": "GabrielRossi01/lanima",
+      "miniatura": "painel/lanima.webp"
     }
   ],
   "stack": ["Java", "Spring Boot", "AWS", "AI", "Next.js", "Angular", "TypeScript"],
