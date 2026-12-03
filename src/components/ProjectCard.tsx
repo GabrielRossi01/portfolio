@@ -13,9 +13,10 @@ export function projectNumber(index: number) {
   return String(index + 1).padStart(3, "0");
 }
 
+// "Ver Projeto" leva à versão hospedada quando existe; senão, ao repositório
 export function projectLinks(
   project: Project,
-  labels: { viewProject: string; viewCaseStudy: string },
+  labels: { viewProject: string },
 ) {
   const hasExternalDemo = Boolean(
     project.demo && project.demo !== project.github,
@@ -24,7 +25,7 @@ export function projectLinks(
   return {
     hasExternalDemo,
     href: hasExternalDemo ? project.demo! : project.github,
-    label: hasExternalDemo ? labels.viewCaseStudy : labels.viewProject,
+    label: labels.viewProject,
   };
 }
 
@@ -297,16 +298,17 @@ export default function ProjectCard({
               {project.scope}
             </p>
 
-            <div className="flex shrink-0 items-center gap-3">
+            <div className="flex shrink-0 items-center gap-4">
               {links.hasExternalDemo && (
                 <a
                   href={project.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`GitHub: ${project.title}`}
-                  className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-md border border-black/20 text-gray-800 transition hover:border-orange-500/60 hover:text-orange-600 dark:border-white/15 dark:text-white dark:hover:border-orange-400/60 dark:hover:text-orange-400"
+                  className="inline-flex min-h-10 cursor-pointer items-center gap-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-gray-700 transition hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
                 >
-                  <Github className="h-4 w-4" />
+                  <Github className="h-3.5 w-3.5" />
+                  {t.projects.viewRepository}
+                  <span className="sr-only">: {project.title}</span>
                 </a>
               )}
 

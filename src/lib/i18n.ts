@@ -189,7 +189,7 @@ export interface Translations {
     subtitle: string;
     viewProject: string;
     viewDemo: string;
-    viewCaseStudy: string;
+    viewRepository: string;
     othersTitle: string;
     othersSwipeHint: string;
     myRole: string;
@@ -354,7 +354,7 @@ export const translations: Record<Language, Translations> = {
       subtitle: "Alguns dos meus trabalhos recentes",
       viewProject: "Ver Projeto",
       viewDemo: "Ver Demo",
-      viewCaseStudy: "Ver Estudo de Caso",
+      viewRepository: "Ver Repositório",
       othersTitle: "Outros projetos",
       othersSwipeHint: "Arraste para ver mais",
       myRole: "Meu papel.",
@@ -384,6 +384,16 @@ export const translations: Record<Language, Translations> = {
             "Publicada no GitHub Actions Marketplace, com um repositório de demonstração open source.",
             "Landing page do produto com playground interativo, em inglês e português.",
           ],
+        },
+        {
+          title: "lanima",
+          company: "",
+          year: "2026",
+          description:
+            "Criei um planner de estudos para Biomedicina que se instala como PWA em tablet, celular e desktop e funciona offline. A partir dos próprios arquivos do aluno, a IA gera resumos com as fontes citadas e quizzes, e o app reúne caderno com escrita à mão, atlas 3D do corpo humano, modo foco e ranking por turma, tudo rodando em planos gratuitos.",
+          category: "Fullstack / IA / PWA",
+          team: "",
+          scope: "PWA / Offline-first / IA",
         },
         {
           title: "orion-infra-aws",
@@ -699,7 +709,7 @@ export const translations: Record<Language, Translations> = {
       subtitle: "Some of my recent work",
       viewProject: "View Project",
       viewDemo: "View Demo",
-      viewCaseStudy: "View Case Study",
+      viewRepository: "View Repository",
       othersTitle: "Other projects",
       othersSwipeHint: "Swipe to see more",
       myRole: "My role.",
@@ -729,6 +739,16 @@ export const translations: Record<Language, Translations> = {
             "Published on the GitHub Actions Marketplace, with an open-source demo repository.",
             "Product landing page with an interactive playground, in English and Portuguese.",
           ],
+        },
+        {
+          title: "lanima",
+          company: "",
+          year: "2026",
+          description:
+            "I built a study planner for Biomedicine students that installs as a PWA on tablet, phone and desktop and works offline. From the student's own files, AI generates summaries with cited sources and quizzes, and the app brings together a handwriting notebook, a 3D atlas of the human body, a focus mode and class rankings, all running on free plans.",
+          category: "Fullstack / AI / PWA",
+          team: "",
+          scope: "PWA / Offline-first / AI",
         },
         {
           title: "orion-infra-aws",
@@ -1045,7 +1065,7 @@ export const translations: Record<Language, Translations> = {
       subtitle: "Algunos de mis trabajos recientes",
       viewProject: "Ver Proyecto",
       viewDemo: "Ver Demo",
-      viewCaseStudy: "Ver Caso de Estudio",
+      viewRepository: "Ver Repositorio",
       othersTitle: "Otros proyectos",
       othersSwipeHint: "Desliza para ver más",
       myRole: "Mi rol.",
@@ -1075,6 +1095,16 @@ export const translations: Record<Language, Translations> = {
             "Publicada en el GitHub Actions Marketplace, con un repositorio de demostración open source.",
             "Landing page del producto con un playground interactivo, en inglés y portugués.",
           ],
+        },
+        {
+          title: "lanima",
+          company: "",
+          year: "2026",
+          description:
+            "Creé un planificador de estudios para Biomedicina que se instala como PWA en tablet, celular y escritorio y funciona sin conexión. A partir de los propios archivos del estudiante, la IA genera resúmenes con las fuentes citadas y quizzes, y la app reúne un cuaderno con escritura a mano, un atlas 3D del cuerpo humano, un modo enfoque y rankings por clase, todo funcionando en planes gratuitos.",
+          category: "Fullstack / IA / PWA",
+          team: "",
+          scope: "PWA / Offline-first / IA",
         },
         {
           title: "orion-infra-aws",
