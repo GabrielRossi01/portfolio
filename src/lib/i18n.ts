@@ -362,7 +362,7 @@ export const translations: Record<Language, Translations> = {
         {
           title: "knowball",
           company: "Oracle",
-          year: "2025 – 2026",
+          year: "Ago 2025 – Out 2026",
           description:
             "Desenvolvi uma plataforma fullstack para gerenciar campeonatos, partidas e denúncias nas categorias de base do futebol brasileiro e combater a manipulação de resultados, com API REST segura em JWT documentada no Swagger, frontend Angular e assistente virtual com Spring AI.",
           category: "Fullstack / IA",
@@ -373,7 +373,7 @@ export const translations: Record<Language, Translations> = {
         {
           title: "bootlift",
           company: "Open Source",
-          year: "2026",
+          year: "Nov 2026",
           description:
             "Criei uma GitHub Action open source que mede a prontidão de projetos Java para o Spring Boot 4 por análise estática, sem compilar. No pull request, só as linhas novas podem reprovar o job, então a migração para de piorar, e as correções determinísticas viram sugestões de um clique.",
           category: "DevOps / CI/CD / Open Source",
@@ -388,7 +388,7 @@ export const translations: Record<Language, Translations> = {
         {
           title: "lanima",
           company: "",
-          year: "2026",
+          year: "Dez 2026",
           description:
             "Criei um planner de estudos para Biomedicina que se instala como PWA em tablet, celular e desktop e funciona offline. A partir dos próprios arquivos do aluno, a IA gera resumos com as fontes citadas e quizzes, e o app reúne caderno com escrita à mão, atlas 3D do corpo humano, modo foco e ranking por turma, tudo rodando em planos gratuitos.",
           category: "Fullstack / IA / PWA",
@@ -717,7 +717,7 @@ export const translations: Record<Language, Translations> = {
         {
           title: "knowball",
           company: "Oracle",
-          year: "2025 – 2026",
+          year: "Aug 2025 – Oct 2026",
           description:
             "I built a full-stack platform to manage championships, matches and reports in Brazilian youth football and fight result manipulation, with a secure JWT REST API documented in Swagger, an Angular frontend and a Spring AI virtual assistant.",
           category: "Fullstack / AI / Backend",
@@ -728,7 +728,7 @@ export const translations: Record<Language, Translations> = {
         {
           title: "bootlift",
           company: "Open Source",
-          year: "2026",
+          year: "Nov 2026",
           description:
             "I built an open source GitHub Action that measures how ready Java projects are for Spring Boot 4 through static analysis, with no compilation. On pull requests only new lines can fail the job, so the migration stops getting worse, and deterministic fixes become one-click suggestions.",
           category: "DevOps / CI/CD / Open Source",
@@ -743,7 +743,7 @@ export const translations: Record<Language, Translations> = {
         {
           title: "lanima",
           company: "",
-          year: "2026",
+          year: "Dec 2026",
           description:
             "I built a study planner for Biomedicine students that installs as a PWA on tablet, phone and desktop and works offline. From the student's own files, AI generates summaries with cited sources and quizzes, and the app brings together a handwriting notebook, a 3D atlas of the human body, a focus mode and class rankings, all running on free plans.",
           category: "Fullstack / AI / PWA",
@@ -1073,7 +1073,7 @@ export const translations: Record<Language, Translations> = {
         {
           title: "knowball",
           company: "Oracle",
-          year: "2025 – 2026",
+          year: "Ago 2025 – Oct 2026",
           description:
             "Desarrollé una plataforma full stack para gestionar campeonatos, partidos y denuncias en las categorías juveniles del fútbol brasileño y combatir la manipulación de resultados, con API REST segura con JWT documentada en Swagger, frontend Angular y asistente virtual con Spring AI.",
           category: "Fullstack / IA / Backend",
@@ -1084,7 +1084,7 @@ export const translations: Record<Language, Translations> = {
         {
           title: "bootlift",
           company: "Open Source",
-          year: "2026",
+          year: "Nov 2026",
           description:
             "Creé una GitHub Action open source que mide qué tan preparados están los proyectos Java para Spring Boot 4 mediante análisis estático, sin compilar. En el pull request solo las líneas nuevas pueden reprobar el job, así la migración deja de empeorar, y las correcciones deterministas se vuelven sugerencias de un clic.",
           category: "DevOps / CI/CD / Open Source",
@@ -1099,7 +1099,7 @@ export const translations: Record<Language, Translations> = {
         {
           title: "lanima",
           company: "",
-          year: "2026",
+          year: "Dic 2026",
           description:
             "Creé un planificador de estudios para Biomedicina que se instala como PWA en tablet, celular y escritorio y funciona sin conexión. A partir de los propios archivos del estudiante, la IA genera resúmenes con las fuentes citadas y quizzes, y la app reúne un cuaderno con escritura a mano, un atlas 3D del cuerpo humano, un modo enfoque y rankings por clase, todo funcionando en planes gratuitos.",
           category: "Fullstack / IA / PWA",
