@@ -1,0 +1,75 @@
+/* O cursor nativo some pela classe html.custom-cursor (ver globals.css). */
+
+.cursor {
+  /* branco + difference: claro no fundo escuro, escuro no fundo claro */
+  --cursor-color: #fff;
+  position: fixed;
+  inset: 0;
+  z-index: 10000; /* acima da intro */
+  pointer-events: none;
+  mix-blend-mode: difference;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.cursor[data-visible] {
+  opacity: 1;
+}
+
+/* num campo de texto, fica só o cursor nativo */
+.cursor[data-text] {
+  opacity: 0;
+}
+
+.dot,
+.ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  will-change: transform;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: var(--cursor-color);
+  transition: width 0.2s ease, height 0.2s ease;
+}
+
+.ring {
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid color-mix(in oklab, var(--cursor-color) 35%, transparent);
+  transition:
+    width 0.25s ease,
+    height 0.25s ease,
+    border-color 0.25s ease,
+    background-color 0.25s ease;
+}
+
+/* sobre links e botões: o anel cresce e o ponto encolhe */
+.cursor[data-hover] .ring {
+  width: 48px;
+  height: 48px;
+  border-color: color-mix(in oklab, var(--cursor-color) 60%, transparent);
+  background-color: color-mix(in oklab, var(--cursor-color) 6%, transparent);
+}
+
+.cursor[data-hover] .dot {
+  width: 5px;
+  height: 5px;
+}
+
+/* clique: o anel aperta */
+.cursor[data-pressed] .ring {
+  width: 24px;
+  height: 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dot,
+  .ring {
+    transition: none;
+  }
+}

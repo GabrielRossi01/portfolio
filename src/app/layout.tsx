@@ -6,6 +6,7 @@ import { ThemeProvider } from '@/contexts/ThemeContext';
 import { LanguageProvider } from '@/contexts/LanguageContext';
 import SmoothScroll from '@/components/SmoothScroll';
 import IntroLoader from '@/components/intro/IntroLoader';
+import CustomCursor from '@/components/cursor/CustomCursor';
 import { INTRO_BOOT_SCRIPT } from '@/components/intro/intro-boot';
 import type { Metadata, Viewport } from 'next';
 import { Analytics } from '@vercel/analytics/next';
@@ -92,6 +93,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           {INTRO_BOOT_SCRIPT}
         </Script>
         <IntroLoader />
+        <CustomCursor />
         <ThemeProvider>
           <LanguageProvider>
             <SmoothScroll />

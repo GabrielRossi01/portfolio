@@ -123,6 +123,16 @@
     -moz-osx-font-smoothing: grayscale;
   }
 
+  /* cursor personalizado (components/cursor): some o nativo, menos nos campos de texto */
+  html.custom-cursor,
+  html.custom-cursor * {
+    cursor: none !important;
+  }
+
+  html.custom-cursor :is(textarea, [contenteditable=""], [contenteditable="true"], input:not([type="button"], [type="submit"], [type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"])) {
+    cursor: auto !important;
+  }
+
   .glass {
     background: rgba(255, 255, 255, 0.03);
     backdrop-filter: blur(20px);
